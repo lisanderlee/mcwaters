@@ -11,7 +11,7 @@ import { testimonials } from "@/lib/content/site";
 
 export function Testimonials() {
   return (
-    <section className="section-padding bg-secondary/20">
+    <section className="section-padding surface-muted">
       <div className="container-wide flex flex-col gap-12">
         <FadeIn>
           <SectionHeading
@@ -26,7 +26,7 @@ export function Testimonials() {
         <div className="grid gap-6 md:grid-cols-3">
           {testimonials.map((testimonial, index) => (
             <FadeIn key={testimonial.author} delay={index * 0.08}>
-              <Card className="h-full border-border/60 bg-card/80">
+              <Card className="h-full border-border bg-white shadow-sm">
                 <CardHeader>
                   <Badge variant="secondary" className="w-fit">
                     Placeholder

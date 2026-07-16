@@ -16,7 +16,7 @@ import { services } from "@/lib/content/site";
 
 export function ServicesGrid() {
   return (
-    <section className="section-padding bg-secondary/20">
+    <section className="section-padding surface-accent">
       <div className="container-wide flex flex-col gap-12">
         <FadeIn>
           <SectionHeading
@@ -30,9 +30,9 @@ export function ServicesGrid() {
           {services.map((service, index) => (
             <FadeIn key={service.slug} delay={index * 0.08}>
               <motion.div whileHover={{ y: -4 }} transition={{ duration: 0.2 }}>
-                <Card className="h-full border-border/60 bg-card/80">
+                <Card className="h-full border-border bg-white shadow-sm transition-shadow hover:shadow-md">
                   <CardHeader>
-                    <CardTitle className="font-heading text-xl font-normal">
+                    <CardTitle className="font-heading text-xl font-semibold">
                       {service.title}
                     </CardTitle>
                     <CardDescription className="text-base">

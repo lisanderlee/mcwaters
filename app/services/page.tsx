@@ -32,7 +32,7 @@ export default function ServicesPage() {
                 className="grid gap-8 border-t border-border/60 pt-12 lg:grid-cols-[1fr_1.2fr] lg:gap-16"
               >
                 <div className="flex flex-col gap-4">
-                  <h2 className="font-heading text-3xl font-normal tracking-tight sm:text-4xl">
+                  <h2 className="font-heading text-3xl font-semibold tracking-tight sm:text-4xl">
                     {service.title}
                   </h2>
                   <p className="text-lg text-muted-foreground">
@@ -46,7 +46,7 @@ export default function ServicesPage() {
                   {service.items.map((item) => (
                     <li
                       key={item}
-                      className="flex gap-3 rounded-lg border border-border/40 bg-card/50 px-4 py-3 text-sm text-foreground/90"
+                      className="flex gap-3 rounded-lg border border-border bg-white px-4 py-3 text-sm text-foreground/90 shadow-sm"
                     >
                       <span className="text-muted-foreground">—</span>
                       {item}

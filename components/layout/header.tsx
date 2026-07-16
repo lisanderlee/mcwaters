@@ -21,11 +21,11 @@ export function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 border-b border-border/60 bg-background/90 backdrop-blur-md">
+    <header className="sticky top-0 z-40 border-b border-border bg-background/80 backdrop-blur-lg">
       <div className="container-wide flex h-16 items-center justify-between px-6 sm:px-8 lg:px-12">
         <Link
           href="/"
-          className="font-heading text-xl tracking-tight text-foreground"
+          className="font-heading text-lg font-semibold tracking-tight text-foreground"
         >
           {siteConfig.name}
         </Link>
@@ -36,9 +36,9 @@ export function Header() {
               key={link.href}
               href={link.href}
               className={cn(
-                "text-sm transition-colors hover:text-foreground",
+                "text-sm font-medium transition-colors hover:text-primary",
                 pathname === link.href
-                  ? "text-foreground"
+                  ? "text-primary"
                   : "text-muted-foreground"
               )}
             >
@@ -75,9 +75,9 @@ export function Header() {
                   href={link.href}
                   onClick={() => setOpen(false)}
                   className={cn(
-                    "text-lg transition-colors",
+                    "text-lg font-medium transition-colors",
                     pathname === link.href
-                      ? "text-foreground"
+                      ? "text-primary"
                       : "text-muted-foreground"
                   )}
                 >

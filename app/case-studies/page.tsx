@@ -43,7 +43,7 @@ export default function CaseStudiesPage() {
                   />
                 </div>
                 <div className="flex flex-col gap-2">
-                  <h2 className="flex items-center gap-2 font-heading text-2xl font-normal">
+                  <h2 className="flex items-center gap-2 font-heading text-2xl font-semibold">
                     {study.title}
                     <ArrowUpRight className="size-5 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                   </h2>

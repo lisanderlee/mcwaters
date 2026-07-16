@@ -19,7 +19,7 @@ export function WhyChristine() {
             {whyChristine.highlights.map((item) => (
               <li
                 key={item}
-                className="rounded-xl border border-border/60 bg-card px-5 py-4 text-sm text-foreground"
+                className="rounded-xl border border-border bg-white px-5 py-4 text-sm font-medium text-foreground shadow-sm"
               >
                 {item}
               </li>

@@ -9,5 +9,5 @@ export function getCalendlyUrl(): string | null {
 export function getCalendlyEmbedUrl(): string | null {
   const url = getCalendlyUrl();
   if (!url) return null;
-  return `${url}?hide_gdpr_banner=1&background_color=f7f4ef&text_color=1c1c1c&primary_color=1c1c1c`;
+  return `${url}?hide_gdpr_banner=1&background_color=f8fafc&text_color=0f172a&primary_color=2563eb`;
 }

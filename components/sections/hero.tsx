@@ -34,14 +34,14 @@ export function Hero() {
   }, []);
 
   return (
-    <section className="section-padding border-b border-border/60">
+    <section className="section-padding surface-accent border-b border-border">
       <div className="container-wide">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           <FadeIn className="flex flex-col gap-8">
-            <p className="text-xs font-medium uppercase tracking-[0.25em] text-muted-foreground">
+            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
               Retail Growth Partner
             </p>
-            <h1 className="font-heading text-4xl leading-[1.1] font-normal tracking-tight text-balance sm:text-5xl lg:text-6xl">
+            <h1 className="font-heading text-4xl leading-[1.08] font-semibold tracking-tight text-balance sm:text-5xl lg:text-6xl">
               {hero.headline}
             </h1>
             <div className="flex flex-col gap-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
@@ -64,7 +64,7 @@ export function Hero() {
           <FadeIn delay={0.15} className="relative">
             <div
               ref={imageRef}
-              className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-muted"
+              className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-white shadow-sm ring-1 ring-border"
             >
               <Image
                 src="/images/hero-placeholder.svg"

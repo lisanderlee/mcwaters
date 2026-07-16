@@ -14,7 +14,7 @@ import { caseStudies } from "@/lib/content/site";
 
 export function FeaturedWork() {
   return (
-    <section className="section-padding bg-secondary/20">
+    <section className="section-padding surface-accent">
       <div className="container-wide flex flex-col gap-12">
         <FadeIn>
           <SectionHeading
@@ -28,7 +28,7 @@ export function FeaturedWork() {
           {caseStudies.map((study, index) => (
             <FadeIn key={study.slug} delay={index * 0.08}>
               <Link href={`/case-studies/${study.slug}`} className="group block">
-                <Card className="overflow-hidden border-border/60 bg-card transition-colors hover:border-foreground/20">
+                <Card className="overflow-hidden border-border bg-white shadow-sm transition-all hover:border-primary/30 hover:shadow-md">
                   <div className="relative aspect-[16/10] bg-muted">
                     <Image
                       src={study.gallery[0]}
@@ -39,7 +39,7 @@ export function FeaturedWork() {
                     />
                   </div>
                   <CardHeader>
-                    <CardTitle className="flex items-center justify-between font-heading text-2xl font-normal">
+                    <CardTitle className="flex items-center justify-between font-heading text-2xl font-semibold">
                       {study.title}
                       <ArrowUpRight className="size-5 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                     </CardTitle>

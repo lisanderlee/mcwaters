@@ -4,11 +4,11 @@ import { finalCta } from "@/lib/content/site";
 
 export function FinalCta() {
   return (
-    <section className="section-padding border-t border-border/60">
+    <section className="section-padding">
       <div className="container-narrow">
         <FadeIn>
-          <div className="flex flex-col items-center gap-6 text-center">
-            <h2 className="font-heading max-w-2xl text-3xl leading-tight font-normal tracking-tight text-balance sm:text-4xl lg:text-5xl">
+          <div className="flex flex-col items-center gap-6 rounded-3xl border border-border bg-gradient-to-br from-blue-50 via-white to-slate-50 px-8 py-14 text-center shadow-sm sm:px-12 sm:py-16">
+            <h2 className="font-heading max-w-2xl text-3xl leading-tight font-semibold tracking-tight text-balance sm:text-4xl lg:text-5xl">
               {finalCta.headline}
             </h2>
             <p className="max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">

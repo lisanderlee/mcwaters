@@ -12,7 +12,7 @@ export function Footer() {
           <div className="flex flex-col gap-3">
             <Link
               href="/"
-              className="font-heading text-2xl tracking-tight text-foreground"
+              className="font-heading text-xl font-semibold tracking-tight text-foreground"
             >
               {siteConfig.name}
             </Link>

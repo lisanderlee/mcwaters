@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" fill="none">
-  <rect width="800" height="1000" fill="#DDD5C9"/>
-  <rect x="100" y="80" width="600" height="840" rx="12" fill="#F7F4EF"/>
-  <ellipse cx="400" cy="340" rx="120" ry="140" fill="#E8E2D9"/>
-  <rect x="220" y="540" width="360" height="10" rx="5" fill="#C4B9A8"/>
-  <rect x="260" y="580" width="280" height="8" rx="4" fill="#DDD5C9"/>
-  <rect x="280" y="610" width="240" height="8" rx="4" fill="#DDD5C9"/>
-  <text x="400" y="880" text-anchor="middle" fill="#8A8278" font-family="Georgia, serif" font-size="16" letter-spacing="3">PORTRAIT PLACEHOLDER</text>
+  <rect width="800" height="1000" fill="#E2E8F0"/>
+  <rect x="100" y="80" width="600" height="840" rx="12" fill="#F8FAFC"/>
+  <ellipse cx="400" cy="340" rx="120" ry="140" fill="#EFF6FF"/>
+  <rect x="220" y="540" width="360" height="10" rx="5" fill="#BFDBFE"/>
+  <rect x="260" y="580" width="280" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="280" y="610" width="240" height="8" rx="4" fill="#E2E8F0"/>
+  <text x="400" y="880" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="16" letter-spacing="3">PORTRAIT PLACEHOLDER</text>
 </svg>

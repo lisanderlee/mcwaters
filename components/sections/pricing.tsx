@@ -25,15 +25,17 @@ export function Pricing() {
                 className={cn(
                   "flex h-full flex-col gap-6 rounded-2xl border p-8",
                   tier.featured
-                    ? "border-foreground bg-card shadow-sm"
-                    : "border-border/60 bg-card/60"
+                    ? "border-primary/30 bg-white shadow-md ring-1 ring-primary/10"
+                    : "border-border bg-white shadow-sm"
                 )}
               >
                 <div className="flex flex-col gap-3">
-                  <h3 className="font-heading text-2xl font-normal">
+                  <h3 className="font-heading text-2xl font-semibold">
                     {tier.title}
                   </h3>
-                  <p className="font-heading text-3xl">{tier.price}</p>
+                  <p className="font-heading text-3xl font-semibold text-primary">
+                    {tier.price}
+                  </p>
                   <p className="text-sm leading-relaxed text-muted-foreground">
                     {tier.description}
                   </p>

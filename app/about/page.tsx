@@ -56,7 +56,7 @@ export default function AboutPage() {
                 {whyChristine.highlights.map((item) => (
                   <li
                     key={item}
-                    className="rounded-lg border border-border/60 px-4 py-3 text-sm"
+                    className="rounded-lg border border-border bg-white px-4 py-3 text-sm shadow-sm"
                   >
                     {item}
                   </li>
