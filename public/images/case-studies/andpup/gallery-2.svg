@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="750" viewBox="0 0 600 750" fill="none">
-  <rect width="600" height="750" fill="#E2E8F0"/>
-  <rect x="40" y="40" width="520" height="580" rx="8" fill="#F8FAFC" stroke="#BFDBFE" stroke-width="1.5"/>
-  <text x="300" y="700" text-anchor="middle" fill="#64748B" font-family="system-ui, sans-serif" font-size="14" letter-spacing="2">ANDPUP 2</text>
+  <rect width="600" height="750" fill="#DDD5CB"/>
+  <rect x="40" y="40" width="520" height="580" rx="8" fill="#F5F1EE" stroke="#C8CEC0" stroke-width="1.5"/>
+  <text x="300" y="700" text-anchor="middle" fill="#9D998B" font-family="system-ui, sans-serif" font-size="14" letter-spacing="2">ANDPUP 2</text>
 </svg>

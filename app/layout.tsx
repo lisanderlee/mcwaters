@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { Inter, Plus_Jakarta_Sans } from "next/font/google";
-import { Footer } from "@/components/layout/footer";
-import { Header } from "@/components/layout/header";
+import { Cormorant_Garamond, Inter } from "next/font/google";
+import { SiteChrome } from "@/components/layout/site-chrome";
 import { siteConfig } from "@/lib/content/site";
+import { isComingSoon } from "@/lib/coming-soon";
 import "./globals.css";
 
 const inter = Inter({
@@ -10,18 +10,22 @@ const inter = Inter({
   subsets: ["latin"],
 });
 
-const jakarta = Plus_Jakarta_Sans({
-  variable: "--font-jakarta",
+const cormorant = Cormorant_Garamond({
+  variable: "--font-cormorant",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: ["400", "500", "600"],
 });
 
 export const metadata: Metadata = {
   title: {
-    default: siteConfig.title,
+    default: isComingSoon()
+      ? `Coming Soon | ${siteConfig.name}`
+      : siteConfig.title,
     template: `%s | ${siteConfig.name}`,
   },
-  description: siteConfig.description,
+  description: isComingSoon()
+    ? "Christine Waters retail consulting — website coming soon."
+    : siteConfig.description,
   openGraph: {
     title: siteConfig.title,
     description: siteConfig.description,
@@ -43,12 +47,10 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${jakarta.variable} h-full antialiased`}
+      className={`${inter.variable} ${cormorant.variable} h-full antialiased`}
     >
       <body className="flex min-h-full flex-col">
-        <Header />
-        <main className="flex-1">{children}</main>
-        <Footer />
+        <SiteChrome>{children}</SiteChrome>
       </body>
     </html>
   );

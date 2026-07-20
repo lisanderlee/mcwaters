@@ -17,11 +17,11 @@ export function Process() {
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-5">
           {processSteps.map((step, index) => (
             <FadeIn key={step.step} delay={index * 0.08}>
-              <div className="flex h-full flex-col gap-4 rounded-xl border border-border bg-white p-6 shadow-sm">
-                <span className="font-heading text-3xl font-semibold text-primary/80">
+              <div className="card-surface flex h-full flex-col gap-4 p-6">
+                <span className="font-heading text-3xl font-normal text-[var(--palette-sage)]">
                   {step.step}
                 </span>
-                <h3 className="font-heading text-xl font-semibold">{step.title}</h3>
+                <h3 className="font-heading text-xl font-normal">{step.title}</h3>
                 <p className="text-sm leading-relaxed text-muted-foreground">
                   {step.description}
                 </p>

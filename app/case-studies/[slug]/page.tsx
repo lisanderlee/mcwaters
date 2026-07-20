@@ -56,10 +56,10 @@ export default async function CaseStudyDetailPage({
 
         <FadeIn delay={0.05}>
           <div className="flex flex-col gap-4">
-            <p className="text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground">
+            <p className="eyebrow-label">
               Case Study
             </p>
-            <h1 className="font-heading text-4xl font-semibold tracking-tight sm:text-5xl">
+            <h1 className="font-heading text-4xl font-normal tracking-tight sm:text-5xl">
               {study.title}
             </h1>
             <p className="max-w-2xl text-lg text-muted-foreground">
@@ -84,7 +84,7 @@ export default async function CaseStudyDetailPage({
         <div className="grid gap-12 lg:grid-cols-2">
           <FadeIn delay={0.15}>
             <div className="flex flex-col gap-4">
-              <h2 className="font-heading text-2xl font-semibold">Challenge</h2>
+              <h2 className="font-heading text-2xl font-normal">Challenge</h2>
               <p className="leading-relaxed text-muted-foreground">
                 {study.challenge}
               </p>
@@ -93,7 +93,7 @@ export default async function CaseStudyDetailPage({
 
           <FadeIn delay={0.2}>
             <div className="flex flex-col gap-4">
-              <h2 className="font-heading text-2xl font-semibold">Approach</h2>
+              <h2 className="font-heading text-2xl font-normal">Approach</h2>
               <p className="leading-relaxed text-muted-foreground">
                 {study.approach}
               </p>
@@ -103,7 +103,7 @@ export default async function CaseStudyDetailPage({
 
         <FadeIn delay={0.25}>
           <div className="flex flex-col gap-6">
-            <h2 className="font-heading text-2xl font-semibold">Results</h2>
+            <h2 className="font-heading text-2xl font-normal">Results</h2>
             <ul className="grid gap-4 sm:grid-cols-3">
               {study.results.map((result) => (
                 <li
@@ -119,7 +119,7 @@ export default async function CaseStudyDetailPage({
 
         <FadeIn delay={0.3}>
           <div className="flex flex-col gap-6">
-            <h2 className="font-heading text-2xl font-semibold">Gallery</h2>
+            <h2 className="font-heading text-2xl font-normal">Gallery</h2>
             <div className="grid gap-4 sm:grid-cols-3">
               {study.gallery.map((image, index) => (
                 <div

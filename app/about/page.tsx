@@ -49,14 +49,14 @@ export default function AboutPage() {
 
           <FadeIn delay={0.2}>
             <div className="flex flex-col gap-4">
-              <p className="text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground">
+              <p className="eyebrow-label">
                 Expertise
               </p>
               <ul className="grid gap-3 sm:grid-cols-2">
                 {whyChristine.highlights.map((item) => (
                   <li
                     key={item}
-                    className="rounded-lg border border-border bg-white px-4 py-3 text-sm shadow-sm"
+                    className="rounded-lg border border-border bg-card px-4 py-3 text-sm"
                   >
                     {item}
                   </li>

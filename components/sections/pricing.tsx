@@ -23,17 +23,16 @@ export function Pricing() {
             <FadeIn key={tier.title} delay={index * 0.1}>
               <div
                 className={cn(
-                  "flex h-full flex-col gap-6 rounded-2xl border p-8",
-                  tier.featured
-                    ? "border-primary/30 bg-white shadow-md ring-1 ring-primary/10"
-                    : "border-border bg-white shadow-sm"
+                  "card-surface flex h-full flex-col gap-6 p-8",
+                  tier.featured &&
+                    "shadow-[0_8px_30px_rgba(43,47,40,0.08)] ring-1 ring-[var(--palette-silk)]"
                 )}
               >
                 <div className="flex flex-col gap-3">
-                  <h3 className="font-heading text-2xl font-semibold">
+                  <h3 className="font-heading text-2xl font-normal">
                     {tier.title}
                   </h3>
-                  <p className="font-heading text-3xl font-semibold text-primary">
+                  <p className="font-heading text-3xl font-normal text-secondary-foreground">
                     {tier.price}
                   </p>
                   <p className="text-sm leading-relaxed text-muted-foreground">

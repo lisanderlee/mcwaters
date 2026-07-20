@@ -26,7 +26,7 @@ export function Testimonials() {
         <div className="grid gap-6 md:grid-cols-3">
           {testimonials.map((testimonial, index) => (
             <FadeIn key={testimonial.author} delay={index * 0.08}>
-              <Card className="h-full border-border bg-white shadow-sm">
+              <Card className="card-surface h-full">
                 <CardHeader>
                   <Badge variant="secondary" className="w-fit">
                     Placeholder

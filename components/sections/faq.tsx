@@ -25,7 +25,7 @@ export function FAQ() {
           <Accordion className="w-full">
             {faq.map((item) => (
               <AccordionItem key={item.question} value={item.question}>
-                <AccordionTrigger className="font-heading text-lg font-semibold">
+                <AccordionTrigger className="font-heading text-lg font-normal">
                   {item.question}
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">

@@ -30,9 +30,9 @@ export function ServicesGrid() {
           {services.map((service, index) => (
             <FadeIn key={service.slug} delay={index * 0.08}>
               <motion.div whileHover={{ y: -4 }} transition={{ duration: 0.2 }}>
-                <Card className="h-full border-border bg-white shadow-sm transition-shadow hover:shadow-md">
+                <Card className="card-surface h-full transition-shadow hover:shadow-[0_4px_20px_rgba(43,47,40,0.07)]">
                   <CardHeader>
-                    <CardTitle className="font-heading text-xl font-semibold">
+                    <CardTitle className="font-heading text-xl font-normal">
                       {service.title}
                     </CardTitle>
                     <CardDescription className="text-base">

@@ -12,7 +12,7 @@ export function Footer() {
           <div className="flex flex-col gap-3">
             <Link
               href="/"
-              className="font-heading text-xl font-semibold tracking-tight text-foreground"
+              className="font-heading text-2xl font-normal tracking-tight text-foreground"
             >
               {siteConfig.name}
             </Link>
@@ -23,7 +23,7 @@ export function Footer() {
           </div>
 
           <nav className="flex flex-col gap-3">
-            <p className="text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground">
+            <p className="eyebrow-label">
               Navigate
             </p>
             <div className="flex flex-col gap-2">
@@ -40,7 +40,7 @@ export function Footer() {
           </nav>
 
           <div className="flex flex-col gap-3">
-            <p className="text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground">
+            <p className="eyebrow-label">
               Connect
             </p>
             <Link

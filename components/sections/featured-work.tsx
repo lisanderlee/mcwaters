@@ -28,7 +28,7 @@ export function FeaturedWork() {
           {caseStudies.map((study, index) => (
             <FadeIn key={study.slug} delay={index * 0.08}>
               <Link href={`/case-studies/${study.slug}`} className="group block">
-                <Card className="overflow-hidden border-border bg-white shadow-sm transition-all hover:border-primary/30 hover:shadow-md">
+                <Card className="card-surface overflow-hidden transition-all hover:shadow-[0_4px_20px_rgba(43,47,40,0.07)]">
                   <div className="relative aspect-[16/10] bg-muted">
                     <Image
                       src={study.gallery[0]}
@@ -39,7 +39,7 @@ export function FeaturedWork() {
                     />
                   </div>
                   <CardHeader>
-                    <CardTitle className="flex items-center justify-between font-heading text-2xl font-semibold">
+                    <CardTitle className="flex items-center justify-between font-heading text-2xl font-normal">
                       {study.title}
                       <ArrowUpRight className="size-5 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
                     </CardTitle>
